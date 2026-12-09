@@ -1,0 +1,10 @@
+/ Ejemplo de archivo: PRO_2A_C5_01_Ramirez_Soto.txt
+// Algoritmo: Preparar un sándwich para el recreo
+ENTRADA: 2 rebanadas de pan, jamon, queso, mayonesa y un cuchillo.
+PROCESO:
+1. Lavarse las manos con agua y jabon.
+2. Colocar las 2 rebanadas de pan sobre un plato limpio.
+3. Untar mayonesa en una cara de cada rebanada.
+4. Poner el jamon y el queso sobre una rebanada.
+5. Tapar con la otra rebanada y guardar en una bolsa.
+SALIDA: Sandwich listo para llevar a la escuela.
